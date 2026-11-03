@@ -25,6 +25,11 @@ and Kubernetes.
   affect the reliability and efficiency of applications.
 - **Open source:** exploring established codebases, learning from other
   developers, and contributing improvements.
+  
+## Projects
+
+- [rusql](https://github.com/Albebu/rusql) — an early-stage project for learning Rust and exploring systems programming.
+- [Eva](https://github.com/Albebu/Eva) — an HTTP framework built with TypeScript and Bun to explore how web frameworks work.
 
 ## Open source
 
