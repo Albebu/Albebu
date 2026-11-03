@@ -1,14 +1,37 @@
- ### Alex Bellosta
-  Backend-focused full-stack developer based in Barcelona.
+# Hi, I'm Alex 👋
 
-  Currently at NPro (e-commerce health platform): payments, auth,
-  shared libraries between 7 microservices. Interested in architecture,
-  application security, and performance — the decisions where today's
-  shortcut costs you for months.
-  
-  **Day-to-day:** Node.js · TypeScript · Next.js · Prisma · MySQL · K8s
-  **Currently learning:** Application security depth, observability
+I'm a backend-focused full-stack developer based in Barcelona and a Computer
+Engineering student at UOC.
 
-  **Contact:** 
-  - abellostabuiza@gmail.com
-  - [Manfred Profile](https://www.getmanfred.com/perfil/1852a78a-e409-43d2-a5e3-31f51422feed)
+I'm curious about how systems work under the hood. I enjoy understanding the
+reasons behind technical decisions and finding ways to build more secure,
+reliable, and performant applications.
+
+## What I work on
+
+At NPro, I work on an e-commerce health platform, focusing on backend
+development, application security, and performance.
+
+My day-to-day stack includes TypeScript, Node.js, Next.js, Prisma, MySQL,
+and Kubernetes.
+
+## What I'm exploring
+
+- **Low-level systems:** learning Rust and exploring how software works at a
+  lower level.
+- **Application security:** developing my skills through practical work and
+  hands-on labs.
+- **Software architecture and performance:** learning how design decisions
+  affect the reliability and efficiency of applications.
+- **Open source:** exploring established codebases, learning from other
+  developers, and contributing improvements.
+
+## Open source
+
+- [Zed](https://github.com/zed-industries/zed/pull/66390) — a pull request
+  exploring a fix for Git graph updates when tags change.
+
+## Get in touch
+
+- [Email](mailto:abellostabuiza@gmail.com)
+- [Manfred profile](https://www.getmanfred.com/perfil/1852a78a-e409-43d2-a5e3-31f51422feed)
