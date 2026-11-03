@@ -28,8 +28,7 @@ and Kubernetes.
 
 ## Open source
 
-- [Zed](https://github.com/zed-industries/zed/pull/66390) — a pull request
-  exploring a fix for Git graph updates when tags change.
+- [Zed](https://github.com/zed-industries/zed/pull/66390)
 
 ## Get in touch
 
