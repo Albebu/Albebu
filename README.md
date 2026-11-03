@@ -1,4 +1,4 @@
-# Hi, I'm Alex 👋
+# Hi, I'm Alex 👀
 
 I'm a backend-focused full-stack developer based in Barcelona and a Computer
 Engineering student at UOC.
