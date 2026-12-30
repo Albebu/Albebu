@@ -36,4 +36,5 @@ and Kubernetes.
 - [Zed](https://github.com/zed-industries/zed/pull/66390)
 
 ## Get in touch
+- [E-Mail](mailto:contact@albebu.me)
 - [Manfred profile](https://www.getmanfred.com/perfil/1852a78a-e409-43d2-a5e3-31f51422feed)
